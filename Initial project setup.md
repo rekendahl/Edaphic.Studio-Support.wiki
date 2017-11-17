@@ -1,6 +1,6 @@
 **Note!** This is step three in getting started posts so make sure you have downloaded the code as described in [step 2: Example project overview](Example%20Project%20overview).
 
-#IDE Project files
+# IDE Project files
 
 All IDEs (like XCode or VisualStudio) work with project definition files. The term project can be a bit misleading. 
 It's better to think about it as configuration files. A real hardware design project will most have multiple project files for block, sub-system and system level configurations. 
@@ -24,6 +24,23 @@ In our [example](Example%20Project%20overview) there are three "obvious" configu
 
 ## Further project configurations
 
-For many projects the steps above creates a working configuration. For others, like in this example, some more project configurations are needed.
+For many projects the steps above creates a working configuration. For other projects, like in this example, some more project configurations are needed.
+The issue in this project is that many file names are replicated across the different examples. See the following picture for an example.
+![](images/project_overview/PyCharm_Conflicting_Files.png). Since Edaphic.Studio will parse include files it will not have enough information to know what `include "testbench.svh` should resolve to. 
 
+To fix these conflicting files issues we need to configure the project further so that it only deals with `quad_uart/top` files.
+
+1. On Mac/Linux click "PyCharm -> Preferences". On Windows click "File -> Settings"
+2. Click "Project: edaphic_demo" then "Project Structure": ![](images/project_overview/PyCharm_Project_Settings.png)
+3. Right-click on the "alu" directory and choose "Excluded"
+![](images/project_overview/PyCharm_alu_exluded.png)
+4. Right-click in the "block_uart" directory and choose "Excluded"
+![](images/project_overview/PyCharm_block_uart_excluded.png)
+5. Finally click on "quad_uart->verification->testbench->block_uart" and choose "Excluded"
+![](images/project_overview/PyCharm_quad_uart_block_uart_excluded.png)
+6. You Project Settings should now exclude three folder:
+![](images/project_overview/PyCharm_excluded_folders.png)
+7. Click "OK"
+
+You have now removed any duplicated files from the example project. You can work the same way with your own project as needed.
 
