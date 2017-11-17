@@ -1,5 +1,3 @@
-#Example Project Overview
-
 To get started we will use an existing open-source verification project available on [GitHub](https://github.com/rekendahl/edaphic-studio-truss-project). First we will make sure you have the code on your computer.
 The following command clones the project into a directory named `edaphic_demo` - or you can use your favorite [GitHub tool](https://desktop.github.com).
 
