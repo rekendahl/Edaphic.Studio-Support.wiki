@@ -11,12 +11,12 @@ Edaphic.Studio/SV is currently available from the [JetBrains’](http://www.jetb
 4. Once PyCharm is running its time to install the SystemVerilog plugin:
 	* **Note!** Instructions for closed beta users once launched on AppStore install will be easier.
 	* Download the SystemVerilog zip file as per e-mail instructions.
-	* Install the plugin either by "Configure -> Plugin" (seen in the picture below) or "Preferences -> Plugin."
+	* Install the plugin either by **Configure -> Plugin** (seen in the picture below) or **Preferences -> Plugin.**
 ![](images/getting_started/configure_plugin.png/)
 	* Then click “Install plugin from disk…” and navigate to the downloaded file.
 ![](images/getting_started/install_plugin_from_disk.png)
 
-4. Restart PyCharm by clicking "Restart PyCharm"
+4. Restart PyCharm
 ![](images/getting_started/restart_pycharm.png)
 
 Next,to get started with Edaphic.Studio let's download an [open-source example](Example%20Project%20overview) and configure it as a project. 
