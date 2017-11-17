@@ -1,10 +1,10 @@
 # Having issues?
 
-We strive to make Edaphic.Studio a problem free product. That said it's a new product, SystemVerilog is a large language and the Jetbrains' environment is complex. 
+We strive to make Edaphic.Studio a problem free product. That said it's a new product, SystemVerilog is a large language and the JetBrains' environment is complex. 
 At times there will be bugs and when you encounter one please share them with us so we can solve them. Please file them on the [issues](https://github.com/rekendahl/Edaphic.Studio-Support/issues) page describing them as well as you can. 
-We try our best to incorporate all bugs into our regression testing. If you can help with formatting of our issue description then it will help us. This pages gives a summary of ways to format issues.
+We try our best to incorporate all bugs into our regression testing. If you can help with the formatting of the issue description then it will help us. These pages give a summary of ways to format issues.
 
-One tip when you find an issue is to create a new SystemVerilog scratch file (`Ctrl+Shift+Alt+Insert`) and replicate the issue with generic code. Most times the issue can be reduced to a couple of lines. 
+One tip when you find an issue is to create a new SystemVerilog scratch file (`Ctrl+Shift+Alt+Insert`) and replicate the issue with the generic code. Most times the issue can be reduced to a couple of lines. 
 Once you have replicated the problem, please include that code with your report.
 
 The bugs in priority order:
@@ -24,7 +24,7 @@ Below are some suggestions for what to provide with each bug report
 First, determine if the issue is within a file or across files.
 
 ## In file resolve issue
-If it is within file, please provide what does not work using the following format:
+If it is within a file, please provide what does not work using the following format:
 
 ```SystemVerilog
         module mod(input foo);
