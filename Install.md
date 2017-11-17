@@ -19,4 +19,5 @@ Edaphic.Studio/SV is currently available from the [JetBrains’](http://www.jetb
 4. Restart PyCharm by clicking "Restart PyCharm"
 ![](images/getting_started/restart_pycharm.png)
 
-Next, let's get started with a reasonably sized [first project](Example%20Project%20overview.md).
+Next,to get started with Edaphic.Studio let's download an [open-source example](Example%20Project%20overview.md) and configure it as a project. 
+Then we will look closer at using Edaphic.Studio for browsing and editing code. 
