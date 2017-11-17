@@ -1,8 +1,11 @@
 # Having issues?
 
-We love to hear about any issued you are having with Edaphic.Studio. Please file them on the issues page. We try our best to incorporate all bugs into our regression testing. If you can help format your bugs, it helps us.
+We strive to make Edaphic.Studio a problem free product. That said it's a new product, SystemVerilog is a large language and the Jetbrains' environment is complex. 
+At times there will be bugs and when you encounter one please share them with us so we can solve them. Please file them on the [issues](https://github.com/rekendahl/Edaphic.Studio-Support/issues) page describing them as well as you can. 
+We try our best to incorporate all bugs into our regression testing. If you can help with formatting of our issue description then it will help us. This pages gives a summary of ways to format issues.
 
-One tip when you find an issue is to create a new SystemVerilog scratch file (`Ctrl+Shift+Alt+Insert`) and replicate the issue with the generic code. Once you have replicated the problem, please include it in your issue report.
+One tip when you find an issue is to create a new SystemVerilog scratch file (`Ctrl+Shift+Alt+Insert`) and replicate the issue with generic code. Most times the issue can be reduced to a couple of lines. 
+Once you have replicated the problem, please include that code with your report.
 
 The bugs in priority order:
 1. Crashes
@@ -15,7 +18,6 @@ The bugs in priority order:
 
 We also love to hear suggestions for annotating code.
 Below are some suggestions for what to provide with each bug report
-
 
 ## Resolve issues
 
