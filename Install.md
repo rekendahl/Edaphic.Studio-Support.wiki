@@ -6,7 +6,7 @@ Edaphic.Studio's SystemVerilog editor will be available from the [JetBrains’](
 2. If needed there are [more detailed install information](https://www.jetbrains.com/help/idea/install-and-set-up-product.html).
 3. Launch IntelliJ
 	* The first time you launch IntelliJ, there is an initial setup to walk through. These allow you to configure the basic look and feel of the IDE. All settings are easy to change later so choosing the default options works.
-   * If you are new to IDEs, then a [Guided Tour Around PyCharm User Interface](https://www.jetbrains.com/help/idea/discover-intellij-idea.html) might help.
+   * If you are new to IDEs, then a [Guided Tour Around Intellij's User Interface](https://www.jetbrains.com/help/idea/discover-intellij-idea.html) might help.
 4. Once IntelliJ is running its time to install the SystemVerilog plugin:
 	* **Note!** Instructions for closed beta users once launched on AppStore install will be easier.
 	* Download the SystemVerilog zip file as per e-mail instructions.
