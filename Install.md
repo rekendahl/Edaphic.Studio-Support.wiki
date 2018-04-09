@@ -1,14 +1,13 @@
 # Installation and initial setup
 
-Edaphic.Studio/SV is currently available from the [JetBrains’](http://www.jetbrains.com) plugin store. To use it you need to download a JetBrains IDE then install Edaphic.Studio/SV from the plugin store. You can use any of their IDEs, but in these examples, we use the free [PyCharm Community](https://www.jetbrains.com/pycharm/) IDE.
+Edaphic.Studio's SystemVerilog editor will be available from the [JetBrains’](http://www.jetbrains.com) plugin store. So to use Edaphic.Studio you will need to download a JetBrains IDE then install Edaphic.Studio from the plugin store. You can use any of their IDEs, but in these examples, we use the free [IntelliJ](https://www.jetbrains.com/idea) IDE.
 
-1. Download and install [PyCharm *Community Edtion*](https://www.jetbrains.com/pycharm/download/) for your operating system. 
-2. If needed there are [detailed install information](https://www.jetbrains.com/help/pycharm/requirements-installation-and-launching.html).
-3. Launch PyCharm
-	* The first time you launch PyCharm, there is an initial setup to walk through. These allow you to configure the basic look and feel of the IDE. All settings are easy to change later so choosing the default options works.
-   * If you are new to IDEs, then a [Guided Tour Around PyCharm User Interface](https://www.jetbrains.com/help/pycharm/guided-tour-around-pycharm-user-interface.html) might help.
-   * There is also information about [Migrating from Text Editors](https://www.jetbrains.com/help/pycharm/migrating-from-text-editors.html). They can be good to browse through and come back to as you get more experienced. 
-4. Once PyCharm is running its time to install the SystemVerilog plugin:
+1. Download and install [IntelliJ *Community Edtion*](https://www.jetbrains.com/idea/download/) for your operating system. 
+2. If needed there are [more detailed install information](https://www.jetbrains.com/help/idea/install-and-set-up-product.html).
+3. Launch IntelliJ
+	* The first time you launch IntelliJ, there is an initial setup to walk through. These allow you to configure the basic look and feel of the IDE. All settings are easy to change later so choosing the default options works.
+   * If you are new to IDEs, then a [Guided Tour Around PyCharm User Interface](https://www.jetbrains.com/help/idea/discover-intellij-idea.html) might help.
+4. Once IntelliJ is running its time to install the SystemVerilog plugin:
 	* **Note!** Instructions for closed beta users once launched on AppStore install will be easier.
 	* Download the SystemVerilog zip file as per e-mail instructions.
 	* Install the plugin either by **Configure -> Plugin** (seen in the picture below) or **Preferences -> Plugin.**
@@ -16,7 +15,7 @@ Edaphic.Studio/SV is currently available from the [JetBrains’](http://www.jetb
 	* Then click “Install plugin from disk…” and navigate to the downloaded file.
 ![](images/getting_started/install_plugin_from_disk.png)
 
-4. Restart PyCharm
+4. Restart IntelliJ
 ![](images/getting_started/restart_pycharm.png)
 
 Next, to get started with Edaphic.Studio let's download an [open-source example](Example%20Project%20overview) and configure it as a project. 
